@@ -46,7 +46,7 @@ Implemented static routing between multiple networks using routers.
 
 **Practical Experience:** Configured routes between three networks, verified end-to-end connectivity, analyzed routing tables, and tested backup route failover.
 
-📂 **[View Task 07 Repository](../Task-07-Static-and-Default-Routing/)**
+📂 **[View Task 07 Repository](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-03/Task%207)**
 
 ---
 
