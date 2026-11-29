@@ -17,12 +17,12 @@ This task covers Inter-VLAN Routing and First-Hop Redundancy using Router-on-a-S
 ### Topology 1 — Router-on-a-Stick
 <!-- Add topology screenshot here -->
 
-![Router-on-a-Stick Topology](Screenshots\Router-on-a-Stick_Topology.jpg)
+![Router-on-a-Stick Topology](Screenshots\Router_on_a_Stick_Topology.jpg)
 
 ### Topology 2 — Layer 3 Switching & HSRP
 <!-- Add topology screenshot here -->
 
-![Layer 3 Switching and HSRP Topology](Screenshots\Layer_3_Switching_and_HSRP_Topology.jpg)
+![Layer 3 Switching and HSRP Topology](Screenshots\HSRP_Topology.jpg)
 
 ---
 
