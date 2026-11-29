@@ -68,7 +68,7 @@ Implemented dynamic routing using OSPF across three routers.
 
 **Practical Experience:** Established OSPF neighbor relationships, diagnosed timer mismatches, configured passive interfaces, modified route costs, and verified path selection using traceroute.
 
-📂 **[View Task 08 Repository](../Task-08-OSPFv2-Single-Area/)**
+📂 **[View Task 08 Repository](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-03/Task%208)**
 
 ---
 
@@ -91,7 +91,7 @@ Implemented Inter-VLAN Routing using Router-on-a-Stick and Layer 3 Switches, alo
 
 **Practical Experience:** Implemented both Inter-VLAN routing methods, configured HSRP virtual gateways, tested gateway failover using continuous ping, and evaluated network recovery.
 
-📂 **[View Task 09 Repository](../Task-09-Inter-VLAN-Routing-and-First-Hop-Redundancy/)**
+📂 **[View Task 09 Repository](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-03/Task%209)**
 
 ---
 
