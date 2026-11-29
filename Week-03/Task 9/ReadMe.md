@@ -54,9 +54,9 @@ This task covers Inter-VLAN Routing and First-Hop Redundancy using Router-on-a-S
 
 | Lab | Download |
 |---|---|
-| Router-on-a-Stick (.pkt) | [Download Packet Tracer File](files\Week3_Task9_Router_on_a_Stick.pkt) |
-| Layer 3 Switching + HSRP (.pkt) | [Download Packet Tracer File](files\Week3_Task9_Layer3_SVI_HSRP.pkt) |
-| Task 09 Report (.pdf) | [Download PDF Report](docs\Week_3_Task_9_Report.pdf) |
+| Router-on-a-Stick (.pkt) | [Download Packet Tracer File](Week-03/Task 9/files/Week3_Task9_Router_on_a_Stick.pkt) |
+| Layer 3 Switching + HSRP (.pkt) | [Download Packet Tracer File](Week-03/Task 9/files/Week3_Task9_Layer3_SVI_HSRP.pkt) |
+| Task 09 Report (.pdf) | [Download PDF Report](Week-03/Task 9/docs/Week_3_Task_9_Report.pdf) |
 
 ---
 
