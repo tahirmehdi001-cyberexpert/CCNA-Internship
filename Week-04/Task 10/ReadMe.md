@@ -21,8 +21,7 @@ The practical implementation covers centralized DHCP services, DHCP Relay, DNS c
 
 
 - **[View Report (PDF)](docs/Week_4_Task_10_DHCP_DNS_NAT_PAT_Report.pdf)** – Open the complete 10-page practical report.
-- **[Download Report (PDF)](docs/Week_4_Task_10_DHCP_DNS_NAT_PAT_Report.pdf)** – Download the documentation.
-- **[Download Packet Tracer Lab (.pkt)](Task 10/Task_10.pkt)** – Download the original network simulation file.
+- **[Download Packet Tracer Lab](Task_10.pkt)** – Open the complete 10-page practical report.
 
 ## Network Topology
 
