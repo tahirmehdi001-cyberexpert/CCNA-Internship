@@ -31,7 +31,7 @@ The following topology represents the simulated enterprise network, including th
 <!-- Replace the image path below with your actual topology screenshot -->
 
 <p align="center">
-  <img src="./screenshots/network-topology.png" alt="Enterprise Network Topology" width="100%" />
+  <img src="Screenshots/network_topology.png.jpg" alt="Enterprise Network Topology" width="100%" />
 </p>
 
 <p align="center">
@@ -151,14 +151,15 @@ Verified that multiple internal clients shared the WAN IP address `10.0.12.1` us
 ## Repository Structure
 
 ```text
-Week-04-Task-10-DHCP-DNS-NAT-PAT/
+Task10
 │
 ├── README.md
-├── Report.pdf
-├── Packet-Tracer-Lab.pkt
+├── docs
+      └──Week_4_Task_10_DHCP_DNS_NAT_PAT_Report.pdf
+├── Task_10.pkt
 │
 └── screenshots/
-    └── network-topology.png
+    └── network_topology.png
 ```
 
 ## Internship Information
