@@ -19,16 +19,6 @@ This project demonstrates the configuration and verification of essential IP ser
 
 The practical implementation covers centralized DHCP services, DHCP Relay, DNS configuration, and Network Address Translation (NAT/PAT) to enable communication between multiple network subnets.
 
-## Project Resources
-
-<p align="center">
-  <a href="./Report.pdf">
-    <img src="https://img.shields.io/badge/View-Practical%20Report-blue?style=for-the-badge&logo=adobeacrobatreader" />
-  </a>
-  <a href="./Packet-Tracer-Lab.pkt">
-    <img src="https://img.shields.io/badge/Download-Packet%20Tracer%20Lab-green?style=for-the-badge&logo=cisco" />
-  </a>
-</p>
 
 - **[View Report (PDF)](./Report.pdf)** – Open the complete 10-page practical report.
 - **[Download Report (PDF)](./Report.pdf)** – Download the documentation.
@@ -145,6 +135,18 @@ Verified that multiple internal clients shared the WAN IP address `10.0.12.1` us
 - Implemented NAT Overload (PAT).
 - Verified connectivity between internal and remote network devices.
 - Examined NAT translation entries and statistics.
+
+## Project Resources
+
+<p align="center">
+  <a href="docs\Week_4_Task_10_DHCP_DNS_NAT_PAT_Report.pdf">
+    <img src="https://img.shields.io/badge/View-Practical%20Report-blue?style=for-the-badge&logo=adobeacrobatreader" />
+  </a>
+  <a href="./Packet-Tracer-Lab.pkt">
+    <img src="https://img.shields.io/badge/Download-Packet%20Tracer%20Lab-green?style=for-the-badge&logo=cisco" />
+  </a>
+</p>
+
 
 ## Repository Structure
 
