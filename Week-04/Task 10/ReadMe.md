@@ -141,7 +141,7 @@ Verified that multiple internal clients shared the WAN IP address `10.0.12.1` us
   <a href="docs\Week_4_Task_10_DHCP_DNS_NAT_PAT_Report.pdf">
     <img src="https://img.shields.io/badge/View-Practical%20Report-blue?style=for-the-badge&logo=adobeacrobatreader" />
   </a>
-  <a href="Task 10/Task_10.pkt">
+  <a href="/Task_10.pkt">
     <img src="https://img.shields.io/badge/Download-Packet%20Tracer%20Lab-green?style=for-the-badge&logo=cisco" />
   </a>
 </p>
