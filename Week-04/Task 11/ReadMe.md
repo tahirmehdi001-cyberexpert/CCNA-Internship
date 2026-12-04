@@ -24,7 +24,7 @@ The primary objective was to understand how IPv4 and IPv6 coexist on the same ne
 ## 🗺️ Network Topology
 
 <p align="center">
-  <img src="./assets/ipv6-dual-stack-topology.png" alt="IPv6 Dual-Stack Network Topology" width="100%" />
+  <img src="Screenshots/Topology.jpg" alt="IPv6 Dual-Stack Network Topology" width="100%" />
 </p>
 
 <p align="center">
