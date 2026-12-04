@@ -1,68 +1,80 @@
-# Week 4 – Task 11: IPv6 Addressing & Dual-Stack Routing
+# 🌐 Week 4 | Task 11 — IPv6 Addressing & Dual-Stack Routing
 
-## 📌 Overview
+<p align="center">
+  <img src="https://img.shields.io/badge/TechBiz%20Academy-CCNA%20Internship-0D9488?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Week-04-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Task-11-7C3AED?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Completed-16A34A?style=for-the-badge" />
+</p>
 
-This task was completed as part of the **TechBiz Academy – CCNA Networking Internship**.
+<p align="center">
+  <b>Implementing IPv6 Addressing, SLAAC & Dual-Stack Routing using Cisco Packet Tracer.</b>
+</p>
 
-The objective was to implement IPv6 addressing and dual-stack routing in an existing IPv4 network using Cisco Packet Tracer.
+---
 
-The lab demonstrates how IPv4 and IPv6 can operate simultaneously across multiple LANs and routers.
+## 📌 Project Overview
 
-## 🎯 Learning Objectives
+This project demonstrates the implementation of **IPv6 Addressing and Dual-Stack Routing** in a multi-router network environment using Cisco Packet Tracer.
 
-- Understand IPv6 address types (Global Unicast, Link-Local, Unique Local, and Multicast).
-- Calculate Modified EUI-64 Interface Identifiers.
-- Configure IPv6 addressing on router interfaces.
-- Enable IPv6 routing using `ipv6 unicast-routing`.
-- Implement SLAAC for automatic IPv6 address configuration.
-- Configure IPv4 and IPv6 static routing.
-- Verify end-to-end connectivity using IPv4 and IPv6.
+As part of my TechBiz Academy CCNA Networking Internship, I configured IPv6 addressing alongside the existing IPv4 infrastructure, implemented IPv6 static routing, enabled SLAAC, and verified end-to-end connectivity across three different LAN networks.
 
-## 🌐 Lab Topology
+The primary objective was to understand how IPv4 and IPv6 coexist on the same network infrastructure.
 
-The practical lab consists of:
+## 🗺️ Network Topology
 
-- 3 Cisco 2911 Routers:
-  - R1-MAIN
-  - R2-TRANSIT
-  - R3-REMOTE
-- 3 LAN Networks:
-  - LAN-A – 192.168.10.0/24
-  - LAN-B – 192.168.20.0/24
-  - LAN-C – 192.168.30.0/24
-- 3 Switches
-- 6 End Devices (PCs)
+<p align="center">
+  <img src="./assets/ipv6-dual-stack-topology.png" alt="IPv6 Dual-Stack Network Topology" width="100%" />
+</p>
 
-## 🗺️ IPv6 Addressing Plan
+<p align="center">
+  <b>Figure 1 — IPv6 Addressing & Dual-Stack Network Topology</b>
+</p>
 
-| Network / Link | IPv6 Prefix |
+### Network Components
+
+| Component | Details |
 |---|---|
-| LAN-A | `2001:DB8:11:10::/64` |
-| LAN-B | `2001:DB8:11:20::/64` |
-| LAN-C | `2001:DB8:11:30::/64` |
-| R1 ↔ R2 | `2001:DB8:11:12::/64` |
-| R2 ↔ R3 | `2001:DB8:11:23::/64` |
+| Routers | 3 × Cisco 2911 |
+| Switches | 3 × Cisco 2960 |
+| End Devices | 6 × PCs |
+| LAN Networks | LAN-A, LAN-B, LAN-C |
+| WAN Links | 2 Point-to-Point Links |
+| Simulation Tool | Cisco Packet Tracer |
 
-## 🛠️ Technologies & Concepts
+### Router Architecture
 
-- Cisco Packet Tracer
-- IPv6 Addressing
-- Dual-Stack Networking
-- Modified EUI-64
-- SLAAC (Stateless Address Autoconfiguration)
-- IPv4 & IPv6 Static Routing
-- Router Advertisement (RA)
-- ICMPv4 & ICMPv6 Connectivity Testing
+- **R1-MAIN:** Gateway for LAN-A
+- **R2-TRANSIT:** Gateway for LAN-B and transit router
+- **R3-REMOTE:** Gateway for LAN-C
 
-## ⚙️ Configuration Highlights
+---
 
-**1. Enable IPv6 Routing**
+## 🔢 IPv6 Addressing Plan
+
+| Network | IPv4 Network | IPv6 Prefix |
+|---|---|---|
+| LAN-A | `192.168.10.0/24` | `2001:DB8:11:10::/64` |
+| LAN-B | `192.168.20.0/24` | `2001:DB8:11:20::/64` |
+| LAN-C | `192.168.30.0/24` | `2001:DB8:11:30::/64` |
+| R1 ↔ R2 | WAN | `2001:DB8:11:12::/64` |
+| R2 ↔ R3 | WAN | `2001:DB8:11:23::/64` |
+
+---
+
+## ⚙️ Key Implementations
+
+### 1. IPv6 Routing Configuration
+
+Enabled IPv6 packet forwarding on all three routers.
 
 ```bash
 ipv6 unicast-routing
 ```
 
-**2. Configure IPv6 Interface Address**
+### 2. IPv6 Interface Addressing
+
+Configured IPv6 global unicast addresses on LAN and WAN interfaces.
 
 ```bash
 interface gigabitEthernet0/0
@@ -70,32 +82,45 @@ ipv6 address 2001:DB8:11:10::1/64
 no shutdown
 ```
 
-**3. Configure IPv6 Static Routing**
+### 3. Modified EUI-64
 
-```bash
-ipv6 route 2001:DB8:11:20::/64 2001:DB8:11:12::2
-```
+Calculated a 64-bit Interface Identifier from a 48-bit MAC address by inserting `FFFE` and inverting the Universal/Local bit.
 
-**4. Configure SLAAC**
+### 4. SLAAC Configuration
 
-End devices were configured using:
+Implemented Stateless Address Autoconfiguration (SLAAC), allowing PCs to automatically obtain IPv6 addresses through Router Advertisement messages.
 
-`Desktop → IP Configuration → IPv6 Auto Config`
+### 5. Dual-Stack Implementation
 
-## 🧪 Verification & Testing
+Maintained the existing IPv4 configuration while introducing IPv6 addressing and routing on the same network infrastructure.
 
-The following tests were successfully completed:
+### 6. Static Routing
 
-| Connectivity Test | Protocol | Result |
-|---|---|---|
-| LAN-A → LAN-B | IPv4 | ✅ PASS |
-| LAN-A → LAN-B | IPv6 | ✅ PASS |
-| LAN-C → LAN-A | IPv6 | ✅ PASS |
-| LAN-C → LAN-B | IPv6 | ✅ PASS |
+Configured IPv4 and IPv6 static routes to establish communication between LAN-A, LAN-B, and LAN-C.
 
-**Ping Verification:**
-- IPv4 connectivity: 0% packet loss.
-- IPv6 connectivity: 0% packet loss.
+---
+
+## 🧪 Connectivity Verification
+
+Connectivity was tested between different LAN networks using both IPv4 and IPv6.
+
+| Test | Source → Destination | Protocol | Result |
+|---|---|---|---|
+| 01 | LAN-A → LAN-B | IPv4 | ✅ PASS |
+| 02 | LAN-A → LAN-B | IPv6 | ✅ PASS |
+| 03 | LAN-C → LAN-A | IPv6 | ✅ PASS |
+| 04 | LAN-C → LAN-B | IPv6 | ✅ PASS |
+
+### Ping Test Results
+
+| Protocol | Packet Loss |
+|---|---:|
+| IPv4 | 0% |
+| IPv6 | 0% |
+
+**Result:** Successful end-to-end connectivity was verified between the tested networks.
+
+---
 
 ## 🔍 Verification Commands
 
@@ -105,32 +130,57 @@ show ipv6 interface
 show ipv6 route
 show ip interface brief
 show running-config | section ipv6
-ping <IPv6-address>
-ping <IPv4-address>
 ```
 
-## 📚 Skills Gained
+Connectivity testing:
 
-- Practical IPv6 network implementation.
-- IPv4 and IPv6 coexistence.
-- Router interface configuration.
-- IPv6 static route configuration.
-- Automatic IPv6 host configuration using SLAAC.
-- Network troubleshooting and connectivity verification.
+```bash
+ping <IPv4-address>
+ping <IPv6-address>
+```
 
-## 📄 Lab Report
+---
 
-The complete practical documentation includes:
+## 📂 Project Files & Downloads
 
-- Network topology and addressing plan.
-- Modified EUI-64 calculation.
-- Router configurations (R1, R2, R3).
-- SLAAC address verification.
-- Dual-stack implementation.
-- IPv4 and IPv6 connectivity screenshots.
-- Troubleshooting and final results.
+All practical documentation and lab files are organized below.
 
-📎 **Report:** `TechBiz_Week4_Task11_IPv6_Report_.pdf`
+### 📄 Practical Lab Report
+
+Complete 11-page documentation containing the addressing plan, topology, router configurations, EUI-64 calculation, SLAAC verification, connectivity tests, screenshots, and troubleshooting.
+
+<p align="center">
+  <a href="./TechBiz_Week4_Task11_IPv6_Report_.pdf">
+    <img src="https://img.shields.io/badge/VIEW%20PDF%20REPORT-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
+  </a>
+  <a href="./TechBiz_Week4_Task11_IPv6_Report_.pdf" download>
+    <img src="https://img.shields.io/badge/DOWNLOAD%20PDF-2563EB?style=for-the-badge&logo=googledrive&logoColor=white" />
+  </a>
+</p>
+
+### 🖥️ Cisco Packet Tracer Lab
+
+Download the original Packet Tracer project to explore the network topology, router configurations, IPv6 addressing, and connectivity.
+
+<p align="center">
+  <a href="./IPv6-Dual-Stack.pkt">
+    <img src="https://img.shields.io/badge/DOWNLOAD%20PACKET%20TRACER%20FILE-0D9488?style=for-the-badge&logo=cisco&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 🧠 Skills & Knowledge Gained
+
+- IPv6 Addressing and Subnetting
+- Modified EUI-64 Calculation
+- SLAAC Implementation
+- IPv4 and IPv6 Dual-Stack Networking
+- IPv6 Static Routing
+- Cisco IOS Router Configuration
+- ICMPv4 and ICMPv6 Testing
+- Network Troubleshooting
+- Cisco Packet Tracer Simulation
 
 ---
 
@@ -138,12 +188,27 @@ The complete practical documentation includes:
 
 **Tahir Mehdi**
 
-CCNA Certified | Computer Science Student | Networking & Cybersecurity Enthusiast
+CCNA Certified | ADP Computer Science Student | Networking & Cybersecurity Enthusiast
 
-- GitHub: [@tahirmehdi001-cyberexpert](https://github.com/tahirmehdi001-cyberexpert)
-- Internship: TechBiz Academy – CCNA Networking Internship
-- Student ID: TBS-2026-2582
+| Profile | Link |
+|---|---|
+| GitHub | [tahirmehdi001-cyberexpert](https://github.com/tahirmehdi001-cyberexpert) |
+| LinkedIn | [Tahir Mehdi](https://www.linkedin.com/in/tahirmehdi18/) |
+| TryHackMe | [tahirmehdi001](https://tryhackme.com/p/tahirmehdi001) |
+
+**Organization:** TechBiz Academy  
+**Program:** CCNA Networking Internship  
+**Student ID:** TBS-2026-2582  
+**Submission:** December 5, 2026
 
 ---
 
-⭐ *Part of my hands-on CCNA Networking Internship journey at TechBiz Academy.*
+<p align="center">
+  <b>TECHBIZ ACADEMY | CCNA NETWORKING INTERNSHIP</b>
+  <br/>
+  <i>Learning • Configuring • Testing • Building Real-World Networking Skills</i>
+</p>
+
+<p align="center">
+  ⭐ If you find this project useful, consider giving this repository a star!
+</p>
