@@ -150,10 +150,10 @@ All practical documentation and lab files are organized below.
 Complete 11-page documentation containing the addressing plan, topology, router configurations, EUI-64 calculation, SLAAC verification, connectivity tests, screenshots, and troubleshooting.
 
 <p align="center">
-  <a href="./TechBiz_Week4_Task11_IPv6_Report_.pdf">
+  <a href="docs/TechBiz_Week4_Task11_IPv6_Report_.pdf">
     <img src="https://img.shields.io/badge/VIEW%20PDF%20REPORT-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
   </a>
-  <a href="./TechBiz_Week4_Task11_IPv6_Report_.pdf" download>
+  <a href="docs/TechBiz_Week4_Task11_IPv6_Report_.pdf" download>
     <img src="https://img.shields.io/badge/DOWNLOAD%20PDF-2563EB?style=for-the-badge&logo=googledrive&logoColor=white" />
   </a>
 </p>
@@ -163,7 +163,7 @@ Complete 11-page documentation containing the addressing plan, topology, router 
 Download the original Packet Tracer project to explore the network topology, router configurations, IPv6 addressing, and connectivity.
 
 <p align="center">
-  <a href="./IPv6-Dual-Stack.pkt">
+  <a href="Week_4_Task_11.pkt">
     <img src="https://img.shields.io/badge/DOWNLOAD%20PACKET%20TRACER%20FILE-0D9488?style=for-the-badge&logo=cisco&logoColor=white" />
   </a>
 </p>
