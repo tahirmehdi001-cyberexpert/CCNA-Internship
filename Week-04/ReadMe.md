@@ -81,6 +81,9 @@ Implemented essential IP networking services, DHCP relay, DNS resolution, and Ne
 
 </details>
 
+
+_______________________________________________________________________________________________
+
 ### 🌐 Task 11 – IPv6 Addressing and Dual-Stack Routing
 
 <details>
@@ -114,9 +117,14 @@ Implemented IPv6 addressing and dual-stack routing while maintaining the existin
 
 > Outstanding work on implementing dual-stack routing and configuring IPv6 addressing with precision.
 
-📁 **[Open Task 11 – IPv6 Addressing and Dual-Stack Routing](./Task-11-IPv6-Dual-Stack/)**
+📁 **[Open Task 11 – IPv6 Addressing and Dual-Stack Routing](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-04/Task%2011)**
 
 </details>
+
+
+
+_______________________________________________________________________________________________
+
 
 ### 🔐 Task 12 – Access Control Lists (ACLs)
 
@@ -151,7 +159,7 @@ Implemented Cisco Standard and Named Extended Access Control Lists to control ne
 
 > Your comprehensive lab report and clear ACL configurations demonstrate exceptional practical networking mastery.
 
-📁 **[Open Task 12 – Access Control Lists](./Task-12-ACL/)**
+📁 **[Open Task 12 – Access Control Lists](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-04/Task%2012)**
 
 </details>
 
