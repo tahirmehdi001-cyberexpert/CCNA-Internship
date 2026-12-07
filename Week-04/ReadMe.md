@@ -77,7 +77,7 @@ Implemented essential IP networking services, DHCP relay, DNS resolution, and Ne
 
 > Fantastic work configuring DHCP pools, helper addresses, DNS, and NAT/PAT with clear verification outputs!
 
-📁 **[Open Task 10 – DHCP, DNS and NAT/PAT](./Task-10-DHCP-DNS-NAT-PAT/)**
+📁 **[Open Task 10 – DHCP, DNS and NAT/PAT](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-04/Task%2010)**
 
 </details>
 
