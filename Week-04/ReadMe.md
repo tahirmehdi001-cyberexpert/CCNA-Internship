@@ -213,24 +213,26 @@ Week-4/
 │
 ├── README.md
 │
-├── Task-10-DHCP-DNS-NAT-PAT/
+├── Task-10/
 │   ├── README.md
-│   ├── screenshots/
-│   ├── packet-tracer/
-│   └── report/
+│   ├── Screenshots/
+│   ├── Task_10/
+│   └── docs/
+           └── Week_4_Task_10_DHCP_DNS_NAT_PAT_Report
 │
-├── Task-11-IPv6-Dual-Stack/
+├── Task 11/
 │   ├── README.md
-│   ├── screenshots/
-│   ├── packet-tracer/
-│   └── report/
-│
-└── Task-12-ACL/
+│   ├── Screenshots/
+│   ├── Week_4_Task_11/
+│   └── docs/
+│          └──TechBiz_Week4_Task11_IPv6_Report_
+└── Task 12/
     ├── README.md
-    ├── screenshots/
-    ├── packet-tracer/
-    └── report/
-```
+    ├── Screenshotss/
+    ├── Week-04_Task12/
+    └── docs/
+           └──TechBiz_Week4_Task12_ACL_Report
+``` 
 
 ---
 
