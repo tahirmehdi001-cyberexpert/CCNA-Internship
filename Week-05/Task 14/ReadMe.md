@@ -208,7 +208,7 @@ Contains the complete wireless network topology, device configurations, VLAN ass
 
 Contains the detailed technical documentation, network design, configuration procedures, verification results, and implementation evidence.
 
-**[📄 Download Technical Report (DOCX)](docs/TechBiz_Week5_Task14_Report.pdf)**
+**[📄 Download Technical Report (PDF)](docs/TechBiz_Week5_Task14_Report.pdf)**
 
 ### 3. Screenshots and Evidence
 
