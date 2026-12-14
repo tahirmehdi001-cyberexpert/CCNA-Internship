@@ -196,19 +196,19 @@ Download the original Packet Tracer implementation and its accompanying technica
 
 ### 1. Cisco Packet Tracer Project
 
-**File:** `Task14-Wireless-Networking.pkt`
+**File:** `Week5-Task14.pkt`
 
 Contains the complete wireless network topology, device configurations, VLAN assignments, DHCP implementation, and routing configuration.
 
-**[⬇️ Download Packet Tracer Project](Task14-Wireless-Networking.pkt)**
+**[⬇️ Download Packet Tracer Project](Week5-Task14.pkt)**
 
 ### 2. Technical Project Report
 
-**File:** `TechBiz_Week5_Task14_Wireless_Networking_Report_Updated.docx`
+**File:** `TechBiz_Week5_Task14_Report.pdf`
 
 Contains the detailed technical documentation, network design, configuration procedures, verification results, and implementation evidence.
 
-**[📄 Download Technical Report (DOCX)](TechBiz_Week5_Task14_Wireless_Networking_Report_Updated.docx)**
+**[📄 Download Technical Report (DOCX)](docs/TechBiz_Week5_Task14_Report.pdf)**
 
 ### 3. Screenshots and Evidence
 
