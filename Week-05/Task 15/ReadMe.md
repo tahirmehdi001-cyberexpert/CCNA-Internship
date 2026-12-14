@@ -1,55 +1,75 @@
 # 🚀 Week 5 | Task 15 — Automation and Programmability
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/TechBiz%20Academy-Networking%20Internship-0078D4?style=for-the-badge](https://img.shields.io/badge/TechBiz%20Academy-Networking%20Internship-0078D4?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Week-05-blue?style=for-the-badge](https://img.shields.io/badge/Week-05-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Task-15-informational?style=for-the-badge](https://img.shields.io/badge/Task-15-informational?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Score-10%2F10-success?style=for-the-badge](https://img.shields.io/badge/Score-10%2F10-success?style=for-the-badge)" />
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/TechBiz%20Academy-Networking%20Internship-0078D4?style=for-the-badge](https://img.shields.io/badge/TechBiz%20Academy-Networking%20Internship-0078D4?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Week-05-blue?style=for-the-badge](https://img.shields.io/badge/Week-05-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Task-15-informational?style=for-the-badge](https://img.shields.io/badge/Task-15-informational?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Score-10%2F10-success?style=for-the-badge](https://img.shields.io/badge/Score-10%2F10-success?style=for-the-badge)" /> \</p>
 
-\<p align="center">
-&#x20; \<b>REST APIs | JSON | Python | Ansible | Network Automation\</b>
-\</p>
+\<p align="center">   \<b>REST APIs • JSON • Python • Ansible • Network Automation\</b> \</p>
 
 ---
 
 ## 📌 Project Overview
 
-This project was completed as part of the **TechBiz Academy – CCNA Networking Internship, Week 5, Task 15: Automation and Programmability**.
+This project was completed as part of the **TechBiz Academy – CCNA Networking Internship (Week 5, Task 15)**.
 
-The task focused on understanding modern network automation technologies and exploring how REST APIs, JSON, Python, and Ansible can simplify network management.
+The objective was to explore modern network automation and programmability concepts by working with REST APIs, JSON configuration data, Python scripting, and Ansible.
 
-The practical work included designing a three-router network topology in Cisco Packet Tracer, configuring static routing, testing end-to-end connectivity, preparing JSON configuration files, sending HTTP POST requests using Python, and creating a sample Ansible playbook.
+The practical implementation included:
 
-## 🎯 Objectives
+- Designing a three-router network topology in Cisco Packet Tracer.
+- Configuring static routing between three LAN networks.
+- Verifying end-to-end connectivity using ICMP.
+- Creating structured JSON configuration payloads for three routers.
+- Developing a Python script using the Requests library to submit JSON data through HTTP POST requests.
+- Preparing an Ansible playbook and inventory to demonstrate automation concepts.
+
+**Task Result: 10/10**
+
+## 🎯 Project Objectives
 
 - Understand Traditional, Controller-Based, and Intent-Based Networking.
-- Learn how JSON represents network configuration data.
-- Explore REST API communication using HTTP methods.
-- Send JSON payloads to a public REST API testing endpoint.
-- Develop a Python script to process and submit configurations for three routers.
-- Understand Ansible playbooks and inventory files.
-- Build and verify a multi-router network in Cisco Packet Tracer.
+- Explore JSON as a structured configuration data format.
+- Understand REST API communication and HTTP methods.
+- Submit JSON payloads to a REST API testing endpoint.
+- Develop a Python automation script to process multiple router configuration files.
+- Understand Ansible playbooks, inventory files, and YAML syntax.
+- Build and verify a multi-router network using Cisco Packet Tracer.
 
-## 🖥️ Network Topology
+## 🖥️ Network Topology & Lab Architecture
 
-The practical network lab was designed in Cisco Packet Tracer using:
+The network lab was designed in **Cisco Packet Tracer** using three interconnected routers to establish communication between separate LAN networks.
 
-- 3 × Cisco 2911 Routers
-- 3 × Cisco 2960 Switches
-- 3 × PCs
-- Serial WAN connections between routers
-- Ethernet LAN connections between routers and switches
+### Network Components
 
-### Network Addressing
+| Component                | Quantity |
+| ------------------------ | -------: |
+| Cisco 2911 Routers       |        3 |
+| Cisco 2960 Switches      |        3 |
+| End Devices (PCs)        |        3 |
+| Serial WAN Connections   |        2 |
+| Ethernet LAN Connections |        3 |
 
-| Device | LAN Interface | IP Address      |
-| ------ | ------------- | --------------- |
-| R1     | G0/0          | 192.168.10.1/24 |
-| R2     | G0/0          | 192.168.20.1/24 |
-| R3     | G0/0          | 192.168.30.1/24 |
+### Network Topology Screenshot
 
-### WAN Addressing
+**File:** `Automation-Topology.jpg`
+
+\<p align="center">
+&#x20; \<img src="./Screenshots/Automation-Topology.jpg" alt="Week 5 Task 15 - Three Router Network Automation Topology" width="100%" />
+\</p>
+
+\<p align="center">
+&#x20; \<i>Figure 1: Three-router network topology implemented in Cisco Packet Tracer, illustrating interconnected LAN networks and serial WAN links.\</i>
+\</p>
+
+> **Screenshot placement:** Save your Packet Tracer topology screenshot as `Automation-Topology.jpg` inside the `Screenshots` folder.
+
+### LAN Addressing Scheme
+
+| Device | Interface | IP Address   | Subnet |
+| ------ | --------- | ------------ | ------ |
+| R1     | G0/0      | 192.168.10.1 | /24    |
+| R2     | G0/0      | 192.168.20.1 | /24    |
+| R3     | G0/0      | 192.168.30.1 | /24    |
+
+### WAN Addressing Scheme
 
 | Connection | Interface | IP Address   |
 | ---------- | --------- | ------------ |
@@ -58,48 +78,44 @@ The practical network lab was designed in Cisco Packet Tracer using:
 | R2 – R3    | R2 S0/0/1 | 10.0.23.1/30 |
 | R2 – R3    | R3 S0/0/1 | 10.0.23.2/30 |
 
-### Topology Screenshot
+## ⚙️ Technologies & Tools
 
-
-
-## ⚙️ Technologies and Tools
-
-| Technology          | Purpose                                           |
-| ------------------- | ------------------------------------------------- |
-| Cisco Packet Tracer | Network topology design and routing configuration |
-| JSON                | Structured router configuration data              |
-| REST API            | HTTP-based data exchange                          |
-| Postman             | API request and response testing                  |
-| Python 3.12.3       | Automation scripting                              |
-| Requests Library    | Sending HTTP POST requests                        |
-| Ansible             | YAML-based automation concepts                    |
-| GitHub              | Project documentation and file storage            |
+| Technology          | Purpose                                   |
+| ------------------- | ----------------------------------------- |
+| Cisco Packet Tracer | Network topology design and routing       |
+| REST API            | HTTP-based communication                  |
+| JSON                | Structured configuration data             |
+| Python 3.12.3       | Automation scripting                      |
+| Requests Library    | HTTP POST requests                        |
+| Postman             | API request and response testing          |
+| Ansible             | YAML-based automation concepts            |
+| Git & GitHub        | Version control and project documentation |
 
 ## 📂 Project Files & Downloads
 
-All practical files and documentation are available below.
+All source files, configurations, and practical documentation are organized within this repository.
 
 ### 1. Python Automation Script
 
 **`rest_api_test.py`**
 
-Python script that reads three JSON configuration files and sends HTTP POST requests to the HTTPBin testing endpoint.
+A Python script that reads three JSON configuration files and submits their contents to the HTTPBin REST API testing endpoint using HTTP POST requests.
 
 [⬇️ Download Python Automation Script](./rest_api_test.py)
 
-### 2. JSON Configuration Files
+### 2. JSON Router Configuration Files
 
-| File           | Description                     | Download                        |
-| -------------- | ------------------------------- | ------------------------------- |
-| R1_Config.json | Router R1 configuration payload | [⬇️ Download](./R1_Config.json) |
-| R2_Config.json | Router R2 configuration payload | [⬇️ Download](./R2_Config.json) |
-| R3_Config.json | Router R3 configuration payload | [⬇️ Download](./R3_Config.json) |
+| Configuration File | Description                     | Download                     |
+| ------------------ | ------------------------------- | ---------------------------- |
+| R1_Config.json     | Router R1 configuration payload | [Download](./R1_Config.json) |
+| R2_Config.json     | Router R2 configuration payload | [Download](./R2_Config.json) |
+| R3_Config.json     | Router R3 configuration payload | [Download](./R3_Config.json) |
 
 ### 3. Ansible Playbook
 
 **`network_automation.yaml`**
 
-A sample YAML playbook demonstrating Ansible task structure and inventory-based host management.
+A sample YAML playbook demonstrating inventory-based host management and Ansible task structure.
 
 [⬇️ Download Ansible Playbook](./network_automation.yaml)
 
@@ -107,45 +123,50 @@ A sample YAML playbook demonstrating Ansible task structure and inventory-based 
 
 **`Automation-Topology.pkt`**
 
-Download the Packet Tracer project to explore the three-router topology and its static routing configuration.
+The original Cisco Packet Tracer project containing the three-router topology and static routing configuration.
 
 [⬇️ Download Packet Tracer Project](./Automation-Topology.pkt)
 
-### 5. Practical Learning Report
+### 5. Practical Documentation
 
 **`TechBiz_Week5_Task15_Automation_Report.pdf`**
 
-The complete practical report includes:
+The complete practical report documents the implementation, configuration, testing, and learning outcomes.
 
-- Networking approaches and comparison
-- Annotated JSON configuration payload
-- REST API request and response
-- Python automation script and execution output
-- Ansible playbook and explanation
-- Packet Tracer topology and CLI verification
-- Conclusion and learning outcomes
+Report contents:
+
+- Networking approaches and comparison.
+- JSON configuration payloads.
+- REST API request and response demonstration.
+- Python automation script and execution results.
+- Ansible playbook and inventory explanation.
+- Packet Tracer topology and CLI verification.
+- Conclusion and learning outcomes.
 
 [⬇️ Download Complete PDF Report](./TechBiz_Week5_Task15_Automation_Report.pdf)
 
-## 🔌 REST API Demonstration
+## 🔌 REST API Implementation
 
-The HTTPBin public testing service was used to demonstrate REST API communication.
+The public **HTTPBin** testing service was used to demonstrate REST API communication.
 
-**Endpoint:**
+**API Endpoint**
 
 ```http
 POST https://httpbin.org/post
 ```
 
-**Request Content-Type:**
+**Request Header**
 
 ```http
 Content-Type: application/json
 ```
 
-The script submitted the JSON configurations for R1, R2, and R3. HTTPBin echoed the submitted JSON payloads in its responses.
+The Python script processed three router configuration files and submitted their JSON payloads through HTTP POST requests.
 
-\<details> \<summary>\<b>Sample JSON Payload — R1\</b>\</summary>
+HTTPBin echoed the submitted JSON data in its responses, allowing the request and response process to be verified.
+
+\<details>
+\<summary>\<b>View Sample JSON Configuration — Router R1\</b>\</summary>
 
 ```json
 {
@@ -161,53 +182,67 @@ The script submitted the JSON configurations for R1, R2, and R3. HTTPBin echoed 
 
 ## 🐍 Python Automation Results
 
-The Python script was executed successfully using Python 3.12.3 and the Requests library.
+The automation script was successfully executed using **Python 3.12.3** and the Requests library.
 
-| Router | API Status | Result                   |
-| ------ | ---------: | ------------------------ |
-| R1     |   HTTP 200 | JSON echoed successfully |
-| R2     |   HTTP 200 | JSON echoed successfully |
-| R3     |   HTTP 200 | JSON echoed successfully |
+### API Execution Summary
 
-**Result:** All three POST requests returned HTTP 200 OK, confirming successful transmission and reception of the submitted JSON data by the HTTPBin testing endpoint.
+| Router | HTTP Status | Result                   |
+| ------ | ----------: | ------------------------ |
+| R1     |      200 OK | JSON echoed successfully |
+| R2     |      200 OK | JSON echoed successfully |
+| R3     |      200 OK | JSON echoed successfully |
 
-> **Technical Note:** HTTPBin is an API testing service, not a Cisco router. The Python demonstration verified JSON data transmission; it did not configure the actual Packet Tracer routers.
+**Execution Outcome:** All three HTTP POST requests returned `HTTP 200 OK`, confirming successful transmission and reception of the submitted JSON payloads.
 
-## 🌐 Packet Tracer Verification
+> **Technical Note:** HTTPBin is a public API testing service, not a Cisco network device. This demonstration verified JSON data transmission through REST APIs; it did not directly configure the Packet Tracer routers.
 
-Static routing was configured on all three routers to provide communication between the LAN networks.
+## 🌐 Packet Tracer Network Verification
 
-End-to-end connectivity was tested using ICMP ping commands.
+Static routing was configured across all three routers to enable communication between the separate LAN networks.
 
-| Test      | Packets Sent | Received | Packet Loss |
-| --------- | -----------: | -------: | ----------: |
-| PC0 → PC2 |            4 |        4 |          0% |
-| PC1 → PC2 |            4 |        4 |          0% |
-| PC1 → PC0 |            4 |        4 |          0% |
+End-to-end connectivity was verified using ICMP ping tests between PCs.
 
-\<badge>All tested connectivity checks successful\</badge>
+### Connectivity Test Results
+
+| Connectivity Test | Packets Sent | Received | Packet Loss |
+| ----------------- | -----------: | -------: | ----------: |
+| PC0 → PC2         |            4 |        4 |          0% |
+| PC1 → PC2         |            4 |        4 |          0% |
+| PC1 → PC0         |            4 |        4 |          0% |
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Connectivity-Verified-success?style=for-the-badge](https://img.shields.io/badge/Connectivity-Verified-success?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Packet%20Loss-0%25-brightgreen?style=for-the-badge](https://img.shields.io/badge/Packet%20Loss-0%25-brightgreen?style=for-the-badge)" />
+\</p>
+
+**Verification Result:** All three connectivity tests completed successfully with zero packet loss.
 
 ## 🤖 Ansible Automation
 
-A sample Ansible YAML playbook and inventory file were prepared to understand:
+A sample Ansible YAML playbook and inventory file were created to explore infrastructure automation concepts.
 
-- YAML-based automation.
+The implementation demonstrated:
+
+- YAML-based playbook structure.
 - Inventory groups and host variables.
-- Task definitions.
-- The role of Ansible in repeatable network operations.
+- Ansible task definitions.
+- Repeatable automation workflow concepts.
 
-The playbook was saved as a demonstration and was not executed against the Packet Tracer routers. Its debug task displays a message rather than applying device configuration.
+**Execution Note:** The playbook was prepared as a demonstration and was not executed against the Packet Tracer routers. Its debug task displays an informational message rather than applying actual network device configurations.
 
 ## 📚 Key Learning Outcomes
 
-- Understood traditional, controller-based, and intent-based networking.
-- Learned JSON structure and configuration payloads.
-- Practiced REST API communication using HTTP POST.
-- Developed a Python script to process multiple router configuration files.
-- Explored Ansible playbooks and inventory structure.
-- Configured static routing across a three-router topology.
-- Verified end-to-end connectivity through successful ping tests.
-- Learned how automation can reduce repetitive administrative tasks.
+Through this practical assignment, I gained experience in:
+
+- Understanding Traditional, Controller-Based, and Intent-Based Networking.
+- Creating structured JSON configuration files.
+- Exploring REST API communication using HTTP POST.
+- Developing Python scripts to process multiple configuration files.
+- Using the Requests library for API communication.
+- Understanding Ansible inventory and YAML playbook structure.
+- Configuring static routing across multiple routers.
+- Verifying end-to-end network connectivity.
+- Understanding how programmability and automation simplify repetitive network administration tasks.
 
 ## 🏆 Task Achievement
 
@@ -215,23 +250,35 @@ The playbook was saved as a demonstration and was not executed against the Packe
 &#x20; \<img src="[https://img.shields.io/badge/Task%20Result-10%2F10-brightgreen?style=for-the-badge](https://img.shields.io/badge/Task%20Result-10%2F10-brightgreen?style=for-the-badge)" />
 \</p>
 
-**Grading Result: 10/10 — Fantastic work mastering REST APIs, JSON payloads, Python scripting, and network automation concepts!**
+\<p align="center">
+&#x20; \<b>10/10 — Fantastic Work!\</b>
+\</p>
 
-## 👨‍💻 Internship Details
+Successfully completed Week 5, Task 15, demonstrating practical understanding of REST APIs, JSON, Python scripting, Ansible fundamentals, and network automation concepts.
 
-| Detail       | Information                    |
-| ------------ | ------------------------------ |
-| Organization | TechBiz Academy                |
-| Internship   | CCNA Networking Internship     |
-| Intern       | Tahir Mehdi                    |
-| Student ID   | TBS-2026-2582                  |
-| Week         | Week 5                         |
-| Task         | Task 15                        |
-| Task Title   | Automation and Programmability |
-| Result       | 10/10                          |
+## 👨‍💻 Internship Information
+
+| Detail         | Information                    |
+| -------------- | ------------------------------ |
+| Organization   | TechBiz Academy                |
+| Internship     | CCNA Networking Internship     |
+| Intern         | Tahir Mehdi                    |
+| Student ID     | TBS-2026-2582                  |
+| Week           | Week 5                         |
+| Task           | Task 15                        |
+| Task Title     | Automation and Programmability |
+| Grading Result | 10/10                          |
 
 ---
 
-\<p align="center">   \<b>Learning • Practicing • Building • Automating\</b>   \<br />   \<i>Documenting my journey in Networking and Cybersecurity.\</i> \</p>
+\<p align="center">
+&#x20; \<b>Learning • Practicing • Building • Automating\</b>
+&#x20; \<br/>
+&#x20; \<i>Documenting my journey in Networking and Cybersecurity.\</i>
+\</p>
 
-\<p align="center">   \<a href="[https://github.com/tahirmehdi001-cyberexpert](https://github.com/tahirmehdi001-cyberexpert)">GitHub Profile\</a> •   \<a href="[https://www.linkedin.com/in/tahirmehdi18/](https://www.linkedin.com/in/tahirmehdi18/)">LinkedIn\</a> •   \<a href="[https://tryhackme.com/p/tahirmehdi001](https://tryhackme.com/p/tahirmehdi001)">TryHackMe\</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/tahirmehdi001-cyberexpert](https://github.com/tahirmehdi001-cyberexpert)">GitHub Profile\</a> •
+&#x20; \<a href="[https://www.linkedin.com/in/tahirmehdi18/](https://www.linkedin.com/in/tahirmehdi18/)">LinkedIn\</a> •
+&#x20; \<a href="[https://tryhackme.com/p/tahirmehdi001](https://tryhackme.com/p/tahirmehdi001)">TryHackMe\</a>
+\</p>
