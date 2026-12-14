@@ -140,7 +140,7 @@ The complete practical report documents the implementation, configuration, testi
 - Packet Tracer topology and CLI verification.
 - Conclusion and learning outcomes.
 
-[⬇️ Download Complete PDF Report](docs\TechBiz_Week5_Task15_Automation_Report.pdf)
+[⬇️ Download Complete PDF Report](docs/TechBiz_Week5_Task15_Automation_Report.pdf)
 
 ## 🔌 REST API Implementation
 
