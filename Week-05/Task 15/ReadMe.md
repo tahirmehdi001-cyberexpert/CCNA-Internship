@@ -114,7 +114,7 @@ A Python script that reads three JSON configuration files and submits their cont
 
 A sample YAML playbook demonstrating inventory-based host management and Ansible task structure.
 
-[⬇️ Download Ansible Playbook](./network_automation.yaml)
+[⬇️ Download Ansible Playbook](Week-05/Task 15/network_automation.yml)
 
 ### 4. Cisco Packet Tracer Project
 
