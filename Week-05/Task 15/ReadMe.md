@@ -1,8 +1,15 @@
 # 🚀 Week 5 | Task 15 — Automation and Programmability
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/TechBiz%20Academy-Networking%20Internship-0078D4?style=for-the-badge](https://img.shields.io/badge/TechBiz%20Academy-Networking%20Internship-0078D4?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Week-05-blue?style=for-the-badge](https://img.shields.io/badge/Week-05-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Task-15-informational?style=for-the-badge](https://img.shields.io/badge/Task-15-informational?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Score-10%2F10-success?style=for-the-badge](https://img.shields.io/badge/Score-10%2F10-success?style=for-the-badge)" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/TechBiz%20Academy-Networking%20Internship-0078D4?style=for-the-badge](https://img.shields.io/badge/TechBiz%20Academy-Networking%20Internship-0078D4?style=for-the-badge)" alt="TechBiz Academy" />
+&#x20; \<img src="[https://img.shields.io/badge/Week-05-blue?style=for-the-badge](https://img.shields.io/badge/Week-05-blue?style=for-the-badge)" alt="Week 05" />
+&#x20; \<img src="[https://img.shields.io/badge/Task-15-informational?style=for-the-badge](https://img.shields.io/badge/Task-15-informational?style=for-the-badge)" alt="Task 15" />
+&#x20; \<img src="[https://img.shields.io/badge/Score-10%2F10-success?style=for-the-badge](https://img.shields.io/badge/Score-10%2F10-success?style=for-the-badge)" alt="Score 10/10" />
+\</p>
 
-\<p align="center">   \<b>REST APIs • JSON • Python • Ansible • Network Automation\</b> \</p>
+\<p align="center">
+&#x20; \<b>REST APIs • JSON • Python • Ansible • Network Automation\</b>
+\</p>
 
 ---
 
@@ -49,17 +56,13 @@ The network lab was designed in **Cisco Packet Tracer** using three interconnect
 
 ### Network Topology Screenshot
 
-**File:** `Automation-Topology.jpg`
+**Screenshot:** `Automation-Topology.jpg`
 
-\<p align="center">
-&#x20; \<img src="./Screenshots/Automation-Topology.jpg" alt="Week 5 Task 15 - Three Router Network Automation Topology" width="100%" />
-\</p>
+\<p align="center">   \<img src="./Screenshots/Automation-Topology.jpg" alt="Week 5 Task 15 - Three Router Network Automation Topology" width="100%" /> \</p>
 
-\<p align="center">
-&#x20; \<i>Figure 1: Three-router network topology implemented in Cisco Packet Tracer, illustrating interconnected LAN networks and serial WAN links.\</i>
-\</p>
+\<p align="center">   \<i>Figure 1: Three-router network topology implemented in Cisco Packet Tracer, illustrating interconnected LAN networks and serial WAN links.\</i> \</p>
 
-> **Screenshot placement:** Save your Packet Tracer topology screenshot as `Automation-Topology.jpg` inside the `Screenshots` folder.
+> **Screenshot placement:** Upload your Packet Tracer topology screenshot to the `Screenshots` folder using the exact filename `Automation-Topology.jpg`.
 
 ### LAN Addressing Scheme
 
@@ -105,11 +108,11 @@ A Python script that reads three JSON configuration files and submits their cont
 
 ### 2. JSON Router Configuration Files
 
-| Configuration File | Description                     | Download                     |
-| ------------------ | ------------------------------- | ---------------------------- |
-| R1_Config.json     | Router R1 configuration payload | [Download](./R1_Config.json) |
-| R2_Config.json     | Router R2 configuration payload | [Download](./R2_Config.json) |
-| R3_Config.json     | Router R3 configuration payload | [Download](./R3_Config.json) |
+| Configuration File | Description                     | Download                        |
+| ------------------ | ------------------------------- | ------------------------------- |
+| R1_Config.json     | Router R1 configuration payload | [⬇️ Download](./R1_Config.json) |
+| R2_Config.json     | Router R2 configuration payload | [⬇️ Download](./R2_Config.json) |
+| R3_Config.json     | Router R3 configuration payload | [⬇️ Download](./R3_Config.json) |
 
 ### 3. Ansible Playbook
 
@@ -133,12 +136,12 @@ The original Cisco Packet Tracer project containing the three-router topology an
 
 The complete practical report documents the implementation, configuration, testing, and learning outcomes.
 
-Report contents:
+**Report Contents:**
 
 - Networking approaches and comparison.
 - JSON configuration payloads.
 - REST API request and response demonstration.
-- Python automation script and execution results.
+- Python automation script and execution output.
 - Ansible playbook and inventory explanation.
 - Packet Tracer topology and CLI verification.
 - Conclusion and learning outcomes.
@@ -211,8 +214,8 @@ End-to-end connectivity was verified using ICMP ping tests between PCs.
 | PC1 → PC0         |            4 |        4 |          0% |
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Connectivity-Verified-success?style=for-the-badge](https://img.shields.io/badge/Connectivity-Verified-success?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Packet%20Loss-0%25-brightgreen?style=for-the-badge](https://img.shields.io/badge/Packet%20Loss-0%25-brightgreen?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Connectivity-Verified-success?style=for-the-badge](https://img.shields.io/badge/Connectivity-Verified-success?style=for-the-badge)" alt="Connectivity Verified" />
+&#x20; \<img src="[https://img.shields.io/badge/Packet%20Loss-0%25-brightgreen?style=for-the-badge](https://img.shields.io/badge/Packet%20Loss-0%25-brightgreen?style=for-the-badge)" alt="Zero Packet Loss" />
 \</p>
 
 **Verification Result:** All three connectivity tests completed successfully with zero packet loss.
@@ -247,7 +250,7 @@ Through this practical assignment, I gained experience in:
 ## 🏆 Task Achievement
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Task%20Result-10%2F10-brightgreen?style=for-the-badge](https://img.shields.io/badge/Task%20Result-10%2F10-brightgreen?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Task%20Result-10%2F10-brightgreen?style=for-the-badge](https://img.shields.io/badge/Task%20Result-10%2F10-brightgreen?style=for-the-badge)" alt="Task Result 10/10" />
 \</p>
 
 \<p align="center">
