@@ -118,11 +118,11 @@ A sample YAML playbook demonstrating inventory-based host management and Ansible
 
 ### 4. Cisco Packet Tracer Project
 
-**File:** `Automation-Topology.pkt`
+**File:** `Week5_Task15.pkt`
 
 The original Cisco Packet Tracer project containing the three-router topology and static routing configuration.
 
-[⬇️ Download Packet Tracer Project](./Automation-Topology.pkt)
+[⬇️ Download Packet Tracer Project](Week5_Task15.pkt)
 
 ### 5. Practical Documentation
 
@@ -140,7 +140,7 @@ The complete practical report documents the implementation, configuration, testi
 - Packet Tracer topology and CLI verification.
 - Conclusion and learning outcomes.
 
-[⬇️ Download Complete PDF Report](./TechBiz_Week5_Task15_Automation_Report.pdf)
+[⬇️ Download Complete PDF Report](docs\TechBiz_Week5_Task15_Automation_Report.pdf)
 
 ## 🔌 REST API Implementation
 
