@@ -77,7 +77,7 @@ This section tracks my internship assignments, practical activities, and learnin
 | Week 04 | Task 11 | IPv6 Addressing and Dual-Stack Routing | ✅ Completed  | [Explore](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-04/Task%2011) |
 | Week 04 | Task 12 | Access Control Lists | ✅ Completed | [Explore](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-04/Task%2012) |
 | Week 05 | Task 13 | Device Hardening and Layer 2 Security | ⏳ Upcoming | [Explore](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-05/Task%2013) |
-| Week 05 | Task 14 | Wireless Networking | ⏳ Upcoming | [Explore](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-05/Task%2014) |
+| Week 05 | Task 14 | Wireless Networking | ✅ Completed | [Explore](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-05/Task%2014) |
 | Week 05 | Task 15 | Automation and Programmability | ⏳ Upcoming | [Explore](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-05/Task%2015) |
 | Week 06 | Task 16 | Timed Troubleshooting — Fix a Network You Did Not Build | ⏳ Upcoming | [Explore](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-06/Task%2016) |
 | Week 06 | Task 17 | CCNA 200-301 Exam Preparation | ⏳ Upcoming | [Explore](https://github.com/tahirmehdi001-cyberexpert/CCNA-Internship/tree/main/Week-06/Task%2017) |
