@@ -48,7 +48,7 @@ The implementation demonstrates practical knowledge of wireless networking, netw
 
 ### Topology Diagram
 
-![Wireless Network Topology](screenshots/Wireless-Topology.png)
+![Wireless Network Topology](Screenshots/Topology.jpg)
 
 ## 🌐 Network Architecture
 
