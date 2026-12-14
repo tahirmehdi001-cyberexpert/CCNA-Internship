@@ -1,0 +1,9 @@
+---
+- name: Configure Three Cisco Routers
+  hosts: routers
+  gather_facts: no
+
+  tasks:
+    - name: Display router configuration task
+      debug:
+        msg: "Applying configuration to {{ inventory_hostname }}"
