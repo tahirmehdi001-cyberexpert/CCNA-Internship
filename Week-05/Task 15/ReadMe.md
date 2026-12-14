@@ -52,7 +52,7 @@ The network lab was designed in **Cisco Packet Tracer** using three interconnect
 
 ### Network Topology Screenshot
 
-![Three Router Network Topology](./Screenshots/Automation-Topology.jpg)
+![Three Router Network Topology](Screenshots\Automation_Topology.png)
 
 *Figure 1: Three-router network topology implemented in Cisco Packet Tracer, illustrating interconnected LAN networks and serial WAN links.*
 
