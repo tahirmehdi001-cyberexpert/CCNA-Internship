@@ -216,9 +216,7 @@ Contains the detailed technical documentation, network design, configuration pro
 
 Contains topology, wireless configuration, IP addressing, VLAN verification, DHCP verification, and connectivity screenshots.
 
-**[📂 Browse Screenshots](screenshots/)**
 
-> Note: The download links work after the corresponding files and screenshots are uploaded to the repository using the specified filenames and folder structure.
 
 ## 🚀 Future Improvements
 
