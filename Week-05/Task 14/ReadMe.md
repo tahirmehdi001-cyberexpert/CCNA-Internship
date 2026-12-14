@@ -171,30 +171,24 @@ The following verification procedures were performed to validate the implementat
 
 ## 📸 Screenshots and Evidence
 
-The following screenshots provide visual evidence of the network topology, wireless configurations, VLAN implementation, DHCP services, and connectivity verification.
+The following evidence files document the implementation and verification process.
 
-Click any screenshot to view its full-size version.
-
-| No. | Screenshot & Preview | Description |
-|---|---|---|
-| 01 | [![Topology](Screenshots\Wireless-Topology.jpg)](screenshots/Wireless-Topology.jpg) | Complete network topology |
-| 02 | [![STAFF IP](screenshots/STAFF-Laptop-IP.jpg)](screenshots/STAFF-Laptop-IP.jpg) | STAFF IP configuration |
-| 03 | [![GUEST IP](screenshots/GUEST-Laptop-IP.jpg)](screenshots/GUEST-Laptop-IP.jpg) | GUEST IP configuration |
-| 04 | [![STAFF Wireless](screenshots/WRT-STAFF-Wireless-Settings.jpg)](screenshots/WRT-STAFF-Wireless-Settings.jpg) | STAFF SSID and channel |
-| 05 | [![STAFF Security](screenshots/WRT-STAFF-Wireless-Security.jpg)](screenshots/WRT-STAFF-Wireless-Security.jpg) | STAFF WPA2 security |
-| 06 | [![GUEST Wireless](screenshots/WRT-GUEST-Wireless-Settings.jpg)](screenshots/WRT-GUEST-Wireless-Settings.jpg) | GUEST SSID and channel |
-| 07 | [![GUEST Security](screenshots/WRT-GUEST-Wireless-Security.jpg)](screenshots/WRT-GUEST-Wireless-Security.jpg) | GUEST WPA2 security |
-| 08 | [![VLAN](screenshots/SW1-VLAN-Verification.jpg)](screenshots/SW1-VLAN-Verification.jpg) | VLAN configuration |
-| 09 | [![Trunk](screenshots/SW1-Trunk-Verification.jpg)](screenshots/SW1-Trunk-Verification.jpg) | Trunk configuration |
-| 10 | [![Router](screenshots/R1-Interface-Verification.jpg)](screenshots/R1-Interface-Verification.jpg) | Router interface status |
-| 11 | [![DHCP](screenshots/R1-DHCP-Verification.jpg)](screenshots/R1-DHCP-Verification.jpg) | DHCP pool verification |
-| 12 | [![GUEST Ping](screenshots/GUEST-Gateway-Ping.jpg)](screenshots/GUEST-Gateway-Ping.jpg) | GUEST gateway connectivity |
-| 13 | [![STAFF Ping](screenshots/STAFF-Gateway-Ping.jpg)](screenshots/STAFF-Gateway-Ping.jpg) | STAFF gateway connectivity |
-| 14 | [![Inter-VLAN](screenshots/Inter-VLAN-Client-Ping.jpg)](screenshots/Inter-VLAN-Client-Ping.jpg) | Inter-VLAN connectivity |
-
-**Evidence:** All screenshots are available in the [`screenshots/`](screenshots/) directory.
-
-
+| No. | Screenshot | Description | View Full Screenshot |
+|---|---|---|---|
+| 01 | `Wireless-Topology.jpg` | Complete network topology | [View Screenshot](screenshots/Wireless-Topology.jpg) |
+| 02 | `STAFF-Laptop-IP.jpg` | STAFF IP configuration | [View Screenshot](screenshots/STAFF-Laptop-IP.jpg) |
+| 03 | `GUEST-Laptop-IP.jpg` | GUEST IP configuration | [View Screenshot](screenshots/GUEST-Laptop-IP.jpg) |
+| 04 | `WRT-STAFF-Wireless-Settings.jpg` | STAFF SSID and channel | [View Screenshot](screenshots/WRT-STAFF-Wireless-Settings.jpg) |
+| 05 | `WRT-STAFF-Wireless-Security.jpg` | STAFF WPA2 security | [View Screenshot](screenshots/WRT-STAFF-Wireless-Security.jpg) |
+| 06 | `WRT-GUEST-Wireless-Settings.jpg` | GUEST SSID and channel | [View Screenshot](screenshots/WRT-GUEST-Wireless-Settings.jpg) |
+| 07 | `WRT-GUEST-Wireless-Security.jpg` | GUEST WPA2 security | [View Screenshot](screenshots/WRT-GUEST-Wireless-Security.jpg) |
+| 08 | `SW1-VLAN-Verification.jpg` | VLAN configuration | [View Screenshot](screenshots/SW1-VLAN-Verification.jpg) |
+| 09 | `SW1-Trunk-Verification.jpg` | Trunk configuration | [View Screenshot](screenshots/SW1-Trunk-Verification.jpg) |
+| 10 | `R1-Interface-Verification.jpg` | Router interface status | [View Screenshot](screenshots/R1-Interface-Verification.jpg) |
+| 11 | `R1-DHCP-Verification.jpg` | DHCP pool verification | [View Screenshot](screenshots/R1-DHCP-Verification.jpg) |
+| 12 | `GUEST-Gateway-Ping.jpg` | GUEST gateway connectivity | [View Screenshot](screenshots/GUEST-Gateway-Ping.jpg) |
+| 13 | `STAFF-Gateway-Ping.jpg` | STAFF gateway connectivity | [View Screenshot](screenshots/STAFF-Gateway-Ping.jpg) |
+| 14 | `Inter-VLAN-Client-Ping.jpg` | Inter-VLAN connectivity | [View Screenshot](screenshots/Inter-VLAN-Client-Ping.jpg) |
 ## 📥 Project Downloads
 
 Download the original Packet Tracer implementation and its accompanying technical documentation below.
