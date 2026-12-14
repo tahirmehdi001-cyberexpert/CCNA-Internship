@@ -177,7 +177,7 @@ Click any screenshot to view its full-size version.
 
 | No. | Screenshot & Preview | Description |
 |---|---|---|
-| 01 | [![Topology](screenshots/Wireless-Topology.jpg)](screenshots/Wireless-Topology.jpg) | Complete network topology |
+| 01 | [![Topology](Screenshots\Wireless-Topology.jpg)](screenshots/Wireless-Topology.jpg) | Complete network topology |
 | 02 | [![STAFF IP](screenshots/STAFF-Laptop-IP.jpg)](screenshots/STAFF-Laptop-IP.jpg) | STAFF IP configuration |
 | 03 | [![GUEST IP](screenshots/GUEST-Laptop-IP.jpg)](screenshots/GUEST-Laptop-IP.jpg) | GUEST IP configuration |
 | 04 | [![STAFF Wireless](screenshots/WRT-STAFF-Wireless-Settings.jpg)](screenshots/WRT-STAFF-Wireless-Settings.jpg) | STAFF SSID and channel |
